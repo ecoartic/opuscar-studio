@@ -57,7 +57,7 @@ h2{font-size:20px;margin:28px 0 6px}
 .ib h3{margin:0;font-size:16px;direction:ltr;text-align:right}
 .cats span{display:inline-block;margin:2px;padding:1px 8px;border-radius:6px;background:#222630;font-size:12px;direction:ltr;cursor:pointer}
 .st{display:inline-block;padding:1px 8px;border-radius:6px;font-size:12px}
-.st.active{background:#16361f;color:#7fe0a0}.st.bench{background:#3a2a10;color:var(--acc)}.st.watch{background:#1f2a3a;color:#8fbcef}.st.open{background:#33213a;color:#d6a3f0}.st.archive{background:#26282d;color:var(--mut)}.st.ready{background:#16361f;color:#7fe0a0;border:1px dashed #7fe0a0}.st.feed{background:#1d2a2a;color:#8fd6cf}
+.st.active{background:#16361f;color:#7fe0a0}.st.bench{background:#3a2a10;color:var(--acc)}.st.watch{background:#1f2a3a;color:#8fbcef}.st.open{background:#33213a;color:#d6a3f0}.st.archive{background:#26282d;color:var(--mut)}.st.ready{background:#16361f;color:#7fe0a0;border:1px dashed #7fe0a0}.st.tested{background:#0f3a3a;color:#6ff0e0;border:1px solid #6ff0e0}.st.feed{background:#1d2a2a;color:#8fd6cf}
 .s{font-size:14px;margin:0}
 .v{font-size:13px;color:var(--mut);margin:0}
 .lk{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;margin-top:auto;padding-top:4px}
@@ -84,13 +84,13 @@ footer{border-top:1px solid var(--line);padding:22px 16px;text-align:center;colo
   <h2>ابزارها</h2>
   <input id="lq" class="lsearch" type="search" placeholder="جستجو در ابزارها… (مثلاً depth، splat، Blender، mocap)">
   <div class="wfs" id="kinds"></div>
-  <p class="legend"><span class="st active">در استفاده</span> داخل همین سایت کار می‌کند · <span class="st ready">آماده، آنلاین</span> یک کلیک تا استفاده · <span class="st bench">پای سیستم تست شود</span> نیاز به سخت‌افزار و تست · <span class="st watch">زیر نظر</span> مرجع یا ایده</p>
+  <p class="legend"><span class="st tested">روی سیستم تست شد</span> نصب و تست‌شده روی سیستم ARPC · <span class="st active">در استفاده</span> داخل همین سایت کار می‌کند · <span class="st ready">آماده، آنلاین</span> یک کلیک تا استفاده · <span class="st bench">پای سیستم تست شود</span> نیاز به سخت‌افزار و تست · <span class="st watch">زیر نظر</span> مرجع یا ایده</p>
   <div class="filter" id="filter"></div>
   <div class="items" id="items"></div>
 </main>
 <footer>آخرین به‌روزرسانی: <span id="upd"></span> · تصاویر کارت‌ها از README ریپو یا سایت هر ابزار هستند و حق آن‌ها با سازندگان است.</footer>
 <script>
-const ST={active:'در استفاده',bench:'پای سیستم تست شود',watch:'زیر نظر',open:'باز، در حال بررسی',archive:'آرشیو',feed:'از فید، هنوز بررسی نشده',ready:'آماده، آنلاین (بدون نیاز به سیستم)'};
+const ST={tested:'روی سیستم تست شد',active:'در استفاده',bench:'پای سیستم تست شود',watch:'زیر نظر',open:'باز، در حال بررسی',archive:'آرشیو',feed:'از فید، هنوز بررسی نشده',ready:'آماده، آنلاین (بدون نیاز به سیستم)'};
 const NEWDAYS=7;let LATEST='';function isNew(x){return !!x.added&&x.added===LATEST&&(Date.now()-new Date(x.added))/864e5<NEWDAYS;}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -138,7 +138,7 @@ function apply(){
     <p class="s">${esc(x.s)}</p><div class="meta">${x.req?`<span><b>نیاز:</b> ${esc(x.req)}</span>`:''}${x.lic?`<span><b>مجوز:</b> ${esc(x.lic)}</span>`:''}${x.chk?`<span><b>بررسی:</b> ${esc(x.chk)}</span>`:''}</div>${x.v?`<p class="v">${esc(x.v)}</p>`:''}
     <div class="lk">${x.in?`<a href="${esc(x.in)}">باز کردن در این سایت</a>`:''}${x.repo?`<a href="https://github.com/${esc(x.repo)}" target="_blank" rel="noopener">GitHub</a>`:''}${x.site?`<a href="${esc(x.site)}" target="_blank" rel="noopener">سایت</a>`:''}${x.reel?`<a href="${esc(x.reel)}" target="_blank" rel="noopener">ریل</a>`:''}${x.src?`<a href="${esc(x.src)}" target="_blank" rel="noopener">منبع فید</a>`:''}</div></div></div>`;}).join('');
 }
-fetch('library.json?v=76').then(r=>r.json()).then(j=>{L=j;LATEST=L.items.reduce((m,x)=>x.added>m?x.added:m,'');L.categories.forEach(c=>C[c.id]=c);$('upd').textContent=L.updated;layout();drawWfs();drawMap();drawTiles();drawKinds();apply();$('lq').oninput=apply;});
+fetch('library.json?v=77').then(r=>r.json()).then(j=>{L=j;LATEST=L.items.reduce((m,x)=>x.added>m?x.added:m,'');L.categories.forEach(c=>C[c.id]=c);$('upd').textContent=L.updated;layout();drawWfs();drawMap();drawTiles();drawKinds();apply();$('lq').oninput=apply;});
 </script>
 <script src="site.js?v=10"></script>
 </body>
