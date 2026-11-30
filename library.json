@@ -3912,9 +3912,34 @@
    "n": 160,
    "added": "2026-11-30T22:30",
    "chk": "2026-11-30"
+  },
+  {
+   "id": "shaderagent",
+   "n": 161,
+   "t": "ShaderAgent (عکس مرجع ← متریال پروسیجرال قابل‌ویرایش Blender)",
+   "cats": [
+    "blender",
+    "image-3d",
+    "agent"
+   ],
+   "st": "bench",
+   "kind": "tool",
+   "repo": "VAST-AI-Research/ShaderAgent",
+   "reel": "https://www.instagram.com/reel/DgXvEltyXdG/",
+   "img": "img/lib/shaderagent.webp",
+   "lic": "MIT؛ وزن‌های MatScorer جدا روی Hugging Face",
+   "req": "Python 3.10+، Blender 4.1+ روی PATH، GPU انویدیا (Cycles روی CUDA/OptiX)؛ یک endpoint چت با قابلیت دیدن تصویر (کلید OpenAI یا سازگار)؛ اسکورر LoRA روی Qwen3-VL-Reranker-8B",
+   "added": "2026-11-30T22:10",
+   "chk": "2026-11-30",
+   "s": "از VAST (سازندگان UniRig): عکس مرجع ← گراف نود شیدر Blender، نه تکسچر bake‌شده. چهار ایجنت: Classifier (پروسیجرال یا texture-map)، Designer که گراف را در یک DSL فشرده می‌نویسد، رندر Cycles روی سه نمای استاندارد، MatScorer برای جستجوی پارامترها، و Critic که نتیجه را می‌پذیرد یا بازنویسی می‌خواهد. سرور MCP با validate_dsl و render_dsl دارد. آخرین commit ۲۴ سپتامبر ۲۰۲۶.",
+   "v": "برای ساخت سریع متریال واقعی از عکس لوکیشن/prop برای صحنه‌های مجازی (Blender ← Unreal/Aximmetry)؛ خروجی نود است و قابل تنظیم و استفاده‌ی مجدد. ریسک: هر دور به LLM پولی با دید تصویر نیاز دارد (هزینه‌ی API)؛ اسکورر 8B کنار Blender روی ۱۶GB VRAM باید تست شود. 【سیستم ARPC】 موج دوم، بعد از تأیید پایداری CPU."
   }
  ],
  "changelog": [
+  {
+   "d": "2026-11-30 22:10",
+   "t": "ShaderAgent (عکس ← متریال پروسیجرال Blender با چهار ایجنت) اضافه شد."
+  },
   {
    "d": "2026-11-30 22:30",
    "t": "تریاژ صف ۲۲ لینکی: Kimodo، Visualize، Lapian Notes، PhoneBox، Gyroflow و پایپلاین Hunyuan3D 2.1 + UniRig اضافه شدند؛ LingBot-Map 2.0 و Blender MCP یادداشت گرفتند."
