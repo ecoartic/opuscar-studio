@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "categories": [
   {
    "id": "concept-3d",
@@ -1153,12 +1153,12 @@
    "repo": "Robbyant/lingbot-map",
    "src": "https://gittrend.io/repo/Robbyant/lingbot-map",
    "s": "پژوهش (نامزد بهترین مقاله ECCV 2026): بازسازی سه‌بعدی streaming با Geometric Context Transformer.",
-   "v": "برای بازسازی زنده‌ی فضا از ویدیو؛ فعلاً پژوهشی، کنار benchmark محیط دنبال شود.",
+   "v": "برای بازسازی زنده‌ی فضا از ویدیو؛ فعلاً پژوهشی، کنار benchmark محیط دنبال شود. 【نسخه‌ی 2.0، ۳۰ نوامبر】 Robbyant/lingbot-map-v2: «حافظه‌ی قابل‌بازنویسی»؛ drift مسیرهای طولانی را نسبت به V1 کم کرده (طبق گزارش فنی: KITTI از ۲۴٫۰۷ به ۱۷٫۵۶ متر ATE). لایسنس CC BY-NC 4.0 (غیرتجاری). ریل: https://www.instagram.com/reel/DgRc8shvdCu/",
    "added": "2026-11-21T14:05",
    "n": 69,
    "img": "img/lib/lingbot-map.webp",
    "lic": "Apache-2.0",
-   "chk": "2026-11-21"
+   "chk": "2026-11-30"
   },
   {
    "id": "anatomy",
@@ -2106,7 +2106,7 @@
    "repo": "ahujasid/blender-mcp",
    "reel": "https://www.instagram.com/reel/Dfht817u9yA/",
    "s": "پلاگینی که Claude را به Blender وصل می‌کند: ساخت آبجکت، متریال و صحنه با متن.",
-   "v": "روی سیستمت دیده شده ولی در تست اکتبر فعال نبود؛ پایه‌ی Blender Skills.",
+   "v": "روی سیستمت دیده شده ولی در تست اکتبر فعال نبود؛ پایه‌ی Blender Skills. 【۳۰ نوامبر】 در ریل فارسی claude.crafts (DgF0EFCgRgK) کنار Blender Skills، Hunyuan3D 2.1 و UniRig معرفی شد؛ کارت hunyuan-unirig را ببین.",
    "n": 17,
    "added": "2026-11-21T12:00",
    "img": "img/lib/blender-mcp.webp",
@@ -3786,9 +3786,139 @@
    "chk": "2026-11-28",
    "s": "Skill /shorts: پایپلاین ۱۰ مرحله‌ای تعاملی؛ preflight، ترنسکریپت word-level با faster-whisper، امتیازدهی سگمنت‌ها توسط Claude، snap مرزها به صدا، ردیابی چهره/کرسر، رندر 1080×1920 با Remotion (کپشن کارائوکه، hook، progress bar) و خروجی جدا برای Shorts/TikTok/Reels. آخرین commit ۱۰ آوریل ۲۰۲۶.",
    "v": "برای نسخه‌های سوشال برنامه‌های GEM TV کاملاً لوکال روی 4080 SUPER؛ با Edit Ready که قبلاً برای هایلایت فوتبال استفاده کردی مقایسه شود. ریسک: یک سال تقریباً بدون commit جدید؛ کپشن فارسی/RTL در Remotion باید تست شود. 【سیستم ARPC】 فقط با WSL2/لینوکس؛ بعد از نصب WSL2."
+  },
+  {
+   "id": "kimodo",
+   "t": "Kimodo (NVIDIA؛ متن ← حرکت سه‌بعدی کاراکتر، با کنترل مسیر و پوز)",
+   "cats": [
+    "avatar",
+    "motion",
+    "blender"
+   ],
+   "st": "bench",
+   "kind": "tool",
+   "repo": "nv-tlabs/kimodo",
+   "reel": "https://www.instagram.com/reel/DgO5YpmRd6S/",
+   "img": "img/lib/kimodo.webp",
+   "lic": "کد Apache-2.0؛ وزن‌ها NVIDIA Open Model License (بر پایه‌ی Llama 3)",
+   "req": "GPU؛ تولید کامل روی GPU حدود ۱۷GB VRAM لازم دارد؛ روی کارت ۱۶GB با TEXT_ENCODER_DEVICE=cpu؛ بیشتر روی لینوکس توسعه یافته (ویندوز با Docker بهتر)",
+   "s": "مدل diffusion سینماتیک حرکت، آموزش‌دیده روی ۷۰۰ ساعت موشن‌کپچر با مجوز تجاری‌پسند: یک جمله → چند take حرکت انسان یا ربات (حداکثر ۱۰ ثانیه)، با کنترل مسیر، پوز ثابت و تایم‌لاین چند‌پرامپتی؛ CLI و دموی تعاملی. پل‌های جامعه: Kimodo_Blender_Bridge، KimodoUnityBridge و kimodo.cpp. نسخه‌ی real-time به اسم ARDY هم منتشر شده. آخرین commit ۱۵ اکتبر ۲۰۲۶.",
+   "v": "برای ما: انیمیشن سریع کاراکتر برای previz، MetaHuman یا آواتار بدون mocap؛ مکمل rgbmocap و inbetween. حرکت فیزیک ندارد (لغزش پا و تعادل را خودمان باید چک کنیم). 【سیستم ARPC】 با متن‌انکودر روی CPU قابل اجرا؛ بعد از تأیید پایداری CPU.",
+   "n": 155,
+   "added": "2026-11-30T22:30",
+   "chk": "2026-11-30"
+  },
+  {
+   "id": "visualize",
+   "t": "Visualize (Skill: یک خط پرامپت ← کات‌وی سه‌بعدی تعاملی WebGL با نریشن)",
+   "cats": [
+    "threejs",
+    "interactive",
+    "agent"
+   ],
+   "st": "bench",
+   "kind": "tool",
+   "repo": "aaryan1524/visualize",
+   "reel": "https://www.instagram.com/reel/DgRp9kHOt87/",
+   "img": "img/lib/visualize.webp",
+   "lic": "MIT",
+   "req": "Claude Code، Codex یا Antigravity (Agent Skill)؛ Node 24+؛ Chrome headless برای تأیید",
+   "s": "Skill که از «توضیح بده موتور جت چطور کار می‌کند» یک صفحه‌ی HTML آفلاین می‌سازد: کات‌وی سه‌بعدی WebGL با مدل شبیه‌سازی تست‌شده، حالت روشن/تاریک، صداگذاری و چالش «حالا خودت امتحان کن»؛ خروجی با Chrome headless و دو بازبین مستقل چک می‌شود. نسخه‌ی Studio v3.1.",
+   "v": "الگوی خوب برای اینفوگرافیک‌های تعاملی و explainer سه‌بعدی (برنامه‌های علمی/آموزشی، صفحه‌های Behrang Lab). 【سیستم ARPC】 GPU لازم نیست؛ با Claude Code نصب‌شده قابل تست است.",
+   "n": 156,
+   "added": "2026-11-30T22:30",
+   "chk": "2026-11-30"
+  },
+  {
+   "id": "lapian-notes",
+   "t": "Lapian Notes (拉片笔记؛ تحلیل ساختار روایی فیلم با AI، لوکال)",
+   "cats": [
+    "agent",
+    "motion",
+    "film-3d"
+   ],
+   "st": "ready",
+   "kind": "tool",
+   "repo": "bkingfilm/lapian-notes",
+   "site": "https://bkingfilm.github.io/lapian-notes/",
+   "reel": "https://www.instagram.com/reel/DgTpVxRhyEr/",
+   "img": "img/lib/lapian-notes.webp",
+   "lic": "MIT",
+   "req": "نسخه‌ی آنلاین در مرورگر؛ یا دانلود و run.bat در ویندوز؛ هر AI با قابلیت دیدن تصویر (ChatGPT، Claude، Gemini)؛ اختیاری: کلید API خودت",
+   "s": "فیلم را با فاصله‌ی ۱ ثانیه فریم‌برداری و زیرنویس می‌کند، یک «بسته‌ی تحلیل» ZIP برای هر AI می‌سازد، و جواب AI را به تایم‌لاین خطوط روایی، درخت ساختار و منحنی احساس تبدیل می‌کند که با پلیر هماهنگ است؛ خروجی Markdown و فیلمنامه. همه‌چیز لوکال، فیلم آپلود نمی‌شود. رابط چینی، README انگلیسی دارد.",
+   "v": "برای تحلیل فیلم‌ها و سریال‌ها (رفرنس میکرو دراما، ریتم و ساختار اپیزودها). مکمل crv: crv برای «دیدن» یک ویدیو، Lapian برای ساختار روایی کل فیلم. هشدار README: یک فیلم ۶ تا ۸ هزار فریم است و AI رایگان معمولاً بی‌صدا ناقص جواب می‌دهد.",
+   "n": 157,
+   "added": "2026-11-30T22:30",
+   "chk": "2026-11-30"
+  },
+  {
+   "id": "phonebox",
+   "t": "PhoneBox (گوشی اندروید قدیمی ← پنل کنترل لمسی و مانیتور PC)",
+   "cats": [
+    "agent",
+    "interactive"
+   ],
+   "st": "bench",
+   "kind": "tool",
+   "repo": "ersinkoc/phonebox",
+   "reel": "https://www.instagram.com/reel/DgQf9EcoOE5/",
+   "img": "img/lib/phonebox.webp",
+   "lic": "MIT",
+   "req": "گوشی Android 5+ (USB با debugging یا Wi-Fi)؛ agent دسکتاپ ویندوز/مک/لینوکس؛ از Play Store نیست؛ agent ویندوز هنوز امضا ندارد",
+   "s": "اپ اندروید تمام‌صفحه + agent دسکتاپ: ۱۴۲ ویجت و ۳۰ تمپلیت با ویرایشگر وب؛ مانیتور CPU/GPU/RAM، شورتکات و ماکرو، کنترل صدا و OBS (Control Deck)، Home Assistant، و برای AI: سهمیه‌ی Claude/Codex و جلسه‌های Claude Code با دکمه‌ی Allow/Deny از روی گوشی. ۹٬۳۷۴ ستاره، آخرین commit ۳۰ نوامبر ۲۰۲۶.",
+   "v": "جایگزین ارزان Stream Deck برای استودیو: کنترل OBS و مانیتور دمای GPU/CPU سیستم رندر روی یک گوشی قدیمی. هشدار: نصب پیشنهادی README با `irm … | iex` است (اجرای مستقیم اسکریپت از اینترنت)؛ اول اسکریپت را بخوان یا از Releases نصب کن؛ روی سیستم پخش با احتیاط.",
+   "n": 158,
+   "added": "2026-11-30T22:30",
+   "chk": "2026-11-30"
+  },
+  {
+   "id": "gyroflow",
+   "t": "Gyroflow (لرزش‌گیری ویدیو با داده‌ی ژیروسکوپ دوربین)",
+   "cats": [
+    "motion",
+    "film-3d"
+   ],
+   "st": "bench",
+   "kind": "tool",
+   "repo": "gyroflow/gyroflow",
+   "site": "https://gyroflow.xyz",
+   "reel": "https://www.instagram.com/reel/DgTXhSdRLcX/",
+   "img": "img/lib/gyroflow.webp",
+   "lic": "GPL-3.0",
+   "req": "ویندوز/مک/لینوکس؛ GPU؛ فوتیج با داده‌ی ژیرو (GoPro، Sony، DJI، Insta360…)؛ پلاگین Premiere/AE/Resolve/FCP",
+   "s": "لرزش‌گیری با داده‌ی ژیرو و شتاب‌سنج داخل خود فایل: پیش‌نمایش real-time، رندر GPU، اصلاح rolling shutter، زوم تطبیقی، پشتیبانی ۱۰ بیت تا EXR، keyframe و صف رندر؛ متادیتای کامل Sony (IBIS/OIS). حدود ۹٬۸۰۰ ستاره، آخرین commit ۲۹ نوامبر ۲۰۲۶.",
+   "v": "برای فوتیج دست‌به‌دست و پهپاد GEM TV، و مهم‌تر: داده‌ی ژیروی دوربین‌های Sony برای camera tracking و match-move در virtual production قابل استفاده است. ابزار بالغ و رایگان؛ فقط پلاگین‌ها جدا نصب می‌شوند.",
+   "n": 159,
+   "added": "2026-11-30T22:30",
+   "chk": "2026-11-30"
+  },
+  {
+   "id": "hunyuan-unirig",
+   "t": "Hunyuan3D 2.1 + UniRig (عکس ← مدل سه‌بعدی PBR ← ریگ خودکار)",
+   "cats": [
+    "image-3d",
+    "blender",
+    "avatar"
+   ],
+   "st": "bench",
+   "kind": "technique",
+   "repo": "VAST-AI-Research/UniRig",
+   "reel": "https://www.instagram.com/reel/DgF0EFCgRgK/",
+   "img": "img/lib/hunyuan-unirig.webp",
+   "lic": "UniRig: MIT · Hunyuan3D 2.1: Tencent Community License که در اتحادیه‌ی اروپا، بریتانیا و کره‌ی جنوبی اعمال نمی‌شود",
+   "req": "Hunyuan3D 2.1: حدود ۱۰GB VRAM برای شکل، ۲۱GB برای تکسچر (۲۹GB هر دو؛ حالت --low_vram_mode دارد)؛ UniRig: حداقل ۸GB VRAM؛ نودهای ComfyUI هر دو موجود",
+   "s": "پایپلاین چهار ابزار از ریل فارسی claude.crafts: Blender MCP (صحنه با متن)، Blender Skills، Hunyuan3D 2.1 (Tencent؛ عکس ← مش با متریال PBR) و UniRig (SIGGRAPH 2025؛ ریگ خودکار اسکلت برای انسان، حیوان و موجودات). Blender MCP و Blender Skills از قبل در کتابخانه‌اند.",
+   "v": "برای ساخت سریع کاراکتر و prop از کانسپت: Hunyuan3D شکل ← UniRig ریگ ← Kimodo حرکت ← Blender/Unreal. 【سیستم ARPC】 شکل و ریگ روی ۱۶GB شدنی؛ تکسچر فقط با low-VRAM یا جداگانه. ⚠️ لایسنس Hunyuan3D در EU معتبر نیست؛ برای کار در آلمان/اتریش در آینده مهم است.",
+   "n": 160,
+   "added": "2026-11-30T22:30",
+   "chk": "2026-11-30"
   }
  ],
  "changelog": [
+  {
+   "d": "2026-11-30 22:30",
+   "t": "تریاژ صف ۲۲ لینکی: Kimodo، Visualize، Lapian Notes، PhoneBox، Gyroflow و پایپلاین Hunyuan3D 2.1 + UniRig اضافه شدند؛ LingBot-Map 2.0 و Blender MCP یادداشت گرفتند."
+  },
   {
    "d": "2026-11-29 08:20",
    "t": "MAGI-2: لینک آموزش فارسی جلوه‌ی ویژه (مریم صادقی، یوتیوب) اضافه شد."
