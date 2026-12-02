@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "categories": [
   {
    "id": "concept-3d",
@@ -3954,9 +3954,60 @@
    "chk": "2026-12-01",
    "s": "NVIDIA و دانشگاه پنسیلوانیا: از یک عکس، ویدیوی walkthrough با کنترل دوربین می‌سازد که از در و راهرو وارد اتاق‌های دیده‌نشده می‌شود و در بازگشت (حتی بعد از سه دقیقه) ثابت می‌ماند. قبل از هر chunk یک مدل زبانی-تصویری چیدمان سه‌بعدی ناحیه‌ی ندیده را با جعبه‌های برچسب‌دار برنامه‌ریزی می‌کند؛ این layout و یک حافظه‌ی point cloud از نواحی دیده‌شده، در دوربین‌های chunk رندر و به مدل ویدیو داده می‌شوند. طبق مقاله خطای دوربین ۳٫۸ برابر کمتر و ثبات بازگشت به‌طور میانگین ۲۲٪ بهتر.",
    "v": "برای ما: معماری «layout جعبه‌ای + حافظه‌ی سه‌بعدی ← مدل ویدیو» دقیقاً الگوی previz کنترل‌شده برای میکرو دراما و صحنه‌ی مجازی است (و با ویرایش یک جعبه، اتاق عوض می‌شود). تا انتشار کد فقط مرجع ایده؛ نزدیک‌ترین ابزار قابل اجرا: WorldDraft در همین کتابخانه، و Lyra 2.0 از همان آزمایشگاه NVIDIA که کد دارد."
+  },
+  {
+   "id": "trompe",
+   "n": 163,
+   "t": "trompe (Patch؛ لول خاکستری ← تکسچر با AI و camera projection)",
+   "cats": [
+    "image-3d",
+    "threejs",
+    "unreal"
+   ],
+   "st": "bench",
+   "kind": "tool",
+   "repo": "patch-gg/trompe",
+   "site": "https://patch.gg/patch/trompe",
+   "reel": "https://www.instagram.com/reel/DgWSJv1KjCB/",
+   "img": "img/lib/trompe.webp",
+   "lic": "Apache-2.0 (کد)؛ مدل‌های تصویر از طریق fal (هزینه‌ی هر view جدا)",
+   "req": "Node.js + npm، مرورگر Chromium با GPU (planning، projection و bake لوکال روی GPU)؛ کلید fal؛ ورودی .glb با UV و Y-up، پارت‌ها با نام متریال",
+   "added": "2026-12-02T16:10",
+   "chk": "2026-12-02",
+   "s": "یک blockout خاکستری (.glb) را با مدل‌های تصویر رنگ می‌کند: planner کف‌های قابل راه رفتن را پیدا می‌کند و دوربین‌ها را می‌چیند (به‌علاوه‌ی دوربین برای سقف و دیوار بیرونی)، هر view را خاکستری زیر نور overcast رندر می‌کند، FLUX 3 Klein viewهای جدید را نقاشی می‌کند (حدود ۱ سنت) و Fibo 2 Edit گپ‌ها و سقف‌ها را پر می‌کند (۴ سنت)، بعد رنگ روی سطوح project و در یک تکسچر bake می‌شود. خروجی: .glb تکسچرشده + texture.png (۱۸ تا ۹۹ مگ؛ قابل کوچک‌کردن به WebP 4K). نمونه‌ی دهکده: ۱۲۸ view، ۴٫۴۴ دلار، ۲۶ دقیقه. --plan-only رایگان تعداد view را قبل از خرج می‌گوید؛ --resume فقط جاهای خالی را دوباره رنگ می‌کند.",
+   "v": "برای ما: سریع‌ترین مسیر از blockout به ست مجازی قابل‌دیدن برای previz و Aximmetry/Unreal (glTF وارد Unreal می‌شود). محدودیت‌ها: خروجی یک mesh ادغام‌شده است (collision و پارت‌ها باید با همان UV روی مدل خودمان برگردند)، نور در تکسچر bake می‌شود (overcast، پس relight در Unreal ممکن است)، و فعلاً فقط fal (provider لوکال ComfyUI «بعدی» اعلام شده). تست پیشنهادی: یک blockout ساده‌ی استودیو با --plan-only، سپس اجرای کوچک زیر ۱ دلار."
+  },
+  {
+   "id": "papercraft",
+   "n": 164,
+   "t": "papercraft (Agent Skill؛ دنیای پاپ‌آپ کاغذی با three.js)",
+   "cats": [
+    "threejs",
+    "motion",
+    "agent"
+   ],
+   "st": "ready",
+   "kind": "tool",
+   "repo": "xikhar/papercraft",
+   "reel": "https://www.instagram.com/reel/DgaDKoOS7dX/",
+   "img": "img/lib/papercraft.webp",
+   "lic": "MIT",
+   "req": "مرورگر مدرن (three.js r187 از CDN)؛ اسکریپت‌ها: Python 3 + numpy + Pillow؛ capture.py: Playwright با Chrome و ffmpeg برای ویدیو؛ نصب: npx skills add xikhar/papercraft (Claude Code، Codex، Cursor، Gemini CLI…)",
+   "added": "2026-12-02T16:10",
+   "chk": "2026-12-02",
+   "s": "Agent Skill (نسخه‌ی 0.7.0، ۲۸ نوامبر ۲۰۲۶) برای ساخت بازی، صحنه‌ی تعاملی، صفحه‌ی وب، انیمیشن و ویدیو در سبک کتاب پاپ‌آپ کاغذی: کارت‌های چاپی با لبه‌ی برش نازک که روی لولا از زمین بلند می‌شوند، سایه‌ی نرم رنگی، لنز tilt-shift، حرکت لولا و صدای کاغذ. اعداد واقعی از یک بازی three.js منتشرشده را آموزش می‌دهد (انواع سازه، نور، لنز، کاراکتر)، حلقه‌ی measure-and-critique دارد و capture.py استیل و MP4 در سایزهای reel، square، 4k می‌گیرد. تولید تصویر فقط در صورت درخواست؛ همه‌چیز با کد.",
+   "v": "برای ما: آماده‌ی تست در Claude Code روی ARPC (فقط یک npx skills add). کاربرد: bumper، تیتراژ و آیتم کودک برای GEM TV به سبک پاپ‌آپ، و ریلز ۹:۱۶ مستقیم از capture.py — بدون هزینه‌ی AI generation. تست پیشنهادی: «یک ریل ۸ ثانیه‌ای ۹:۱۶ از یک شهر کاغذی که طلوع می‌کند» و بررسی زمان رندر و کیفیت."
   }
  ],
  "changelog": [
+  {
+   "d": "2026-12-02 16:10",
+   "t": "papercraft (Agent Skill سبک پاپ‌آپ کاغذی با three.js؛ MIT) اضافه شد."
+  },
+  {
+   "d": "2026-12-02 16:05",
+   "t": "trompe (Patch؛ تکسچر blockout خاکستری با FLUX/Fibo و camera projection؛ Apache-2.0) اضافه شد."
+  },
   {
    "d": "2026-12-01 00:30",
    "t": "Lyris (NVIDIA؛ walkthrough طولانی از یک عکس با layout جعبه‌ای و حافظه‌ی point cloud؛ فقط مقاله) اضافه شد."
