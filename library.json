@@ -4020,9 +4020,85 @@
    "chk": "2026-12-02",
    "s": "بُرد USB-C متن‌باز (Remi De Coster، وضعیت Validated، ۱۲ نوامبر ۲۰۲۶) با سنسور dToF ماتریسی ST VL53L9CX: تا ۵۴×۴۲ ناحیه (حدود ۲٫۳ هزار نقطه)، برد ۵ سانتی‌متر تا ۸٫۸ متر، FOV ۵۵°×۴۲°، به‌علاوه‌ی IMU شش‌محوره و MCU STM32C552؛ به‌صورت USB CDC داده می‌فرستد و وب‌اپ three.js آن point cloud، depth map و IMU را زنده نشان می‌دهد و ضبط/پخش دارد. در ریل، Laan Labs (سازنده‌ی 3D Scanner App) آن را به Galaxy S23 FE وصل کرده: depth خام ۱۵ fps + ردیابی ARCore ← mesh زنده‌ی تکسچرشده، ۵۲۲ هزار vertex، همه روی گوشی بدون cloud و PC؛ نسخه‌ی iPhone/ARKit هم در ویدیو.",
    "v": "برای ما: LiDAR ارزان برای گوشی‌های بدون LiDAR و برای پروژه‌ی AR (occlusion و mesh واقعی محیط فراتر از depth تخمینی ARCore). برای استودیو: سنسور depth کوچک برای تست occlusion یا tracking ساده، و ورودی depth واقعی برای R&D. محدودیت: رزولوشن depth پایین (۵۴×۴۲) است، پس جزئیات mesh از ترکیب با حرکت و تکسچر دوربین می‌آید. فعلاً فقط hardware خام؛ اپ اسکن Laan Labs عمومی نیست. ارزش ساخت دارد اگر پروژه‌ی AR به depth واقعی نیاز پیدا کند."
+  },
+  {
+   "id": "lightcraft-spark",
+   "n": 166,
+   "t": "Lightcraft Spark (+Jetset؛ پریویز مرورگری و ترکینگ دوربین با iPhone روی پرده‌ی سبز)",
+   "cats": [
+    "chroma",
+    "film-3d",
+    "gaussian",
+    "aximmetry"
+   ],
+   "st": "watch",
+   "kind": "tool",
+   "site": "https://lightcraft.pro",
+   "reel": "https://www.instagram.com/reel/DgaQ7bXB7qb/",
+   "img": "img/lib/lightcraft-spark.webp",
+   "lic": "تجاری؛ سایت: ۱۴ روز trial رایگان (سه seat) و دکمه‌ی Beta Waitlist؛ قیمت در صفحه‌ی اصلی نیامده",
+   "req": "مرورگر + اپ iOS (iPhone)؛ مدل‌های پشتیبانی‌شده و نیاز به LiDAR در سایت ذکر نشده؛ Android ندارد",
+   "added": "2026-12-02T16:35",
+   "chk": "2026-12-02",
+   "s": "Lightcraft (سازنده‌ی Previzion و Jetset): Spark Story یک previz تعاملی مرورگری و موبایلی است؛ تیم روی اسکریپت، Gaussian Splat، assetهای USD (مستقیم از Blender، Unreal و Maya بدون تبدیل به USDZ) و حرکت دوربین هم‌زمان کار می‌کند. اپ iOS کامپوزیت لایو 24p/25p یک‌کلیکی با کیِر AI یا پرده‌ی سبز/آبی دارد و «Superdailies» را روی خود گوشی رندر می‌کند؛ Spark Atlas هر take را به صحنه‌ی سه‌بعدی و بخش اسکریپت وصل می‌کند. در ریل، Josh لوکیشن را در Spark می‌گردد و برای ترکینگ دوربین و فیلمبرداری روی پرده‌ی سبز آماده می‌کند. خروجی اعلام‌شده در سایت: شات‌ها به MP4.",
+   "v": "برای GEM TV: مرجع رقیب/مکمل Aximmetry برای previz سریع و scout مجازی با iPhone (مخصوصاً استودیوی کروما آنتالیا). محدودیت: اکوسیستم بسته و iOS؛ خروجی دیتای ترکینگ دوربین به Unreal/Nuke در منابع بررسی‌شده تأیید نشد. قبل از تصمیم: trial ۱۴ روزه فقط برای مقایسه‌ی previz و scout، نه جایگزین pipeline پخش زنده."
+  },
+  {
+   "id": "paint-a-plate",
+   "n": 167,
+   "t": "Paint a plate (AInVFX؛ VFX روی پلیت در ComfyUI: پاک کردن، اضافه کردن، relight)",
+   "cats": [
+    "matte",
+    "relight",
+    "chroma"
+   ],
+   "st": "bench",
+   "kind": "tool",
+   "repo": "AInVFX/ainvfx-paintaplate",
+   "reel": "https://www.instagram.com/reel/DgcSVJgsj1R/",
+   "img": "img/lib/paint-a-plate.webp",
+   "lic": "کد Apache-2.0؛ مدل‌ها هرکدام لایسنس خود: LTX 2.x Community License (LTX 2.5 و IC-LoRAها)، SAM License، SeedVR2 Apache-2.0، FLUX 3 Klein طبق صفحه‌ی Hugging Face خودش — قبل از استفاده‌ی تجاری بررسی شود",
+   "req": "ComfyUI v0.45.3+ و ComfyUI-LTXVideo؛ NVIDIA با حداقل 16GB VRAM (حداقل تست‌شده؛ کند چون مدل‌ها یکی‌یکی لود می‌شوند)؛ ۶۴GB RAM پیشنهادی؛ ۷۹GB دیسک برای مدل‌ها؛ توکن Hugging Face و پذیرش شرایط چهار مدل؛ جایگزین: Runpod",
+   "added": "2026-12-02T16:35",
+   "chk": "2026-12-02",
+   "s": "برنده‌ی دسته‌ی Open Weights Only و جایزه‌ی «VFX Workflow Built with LTX» در مسابقه‌ی Open Source Higgsfield کامفی (نوامبر ۲۰۲۶). روی فریم اول پلیت نقاشی می‌کنی: Clean (پاک کردن شیء و بازسازی پس‌زمینه؛ با Whole object و SAM 3.1 کل شیء پیدا می‌شود)، Paint (اضافه کردن چیز جدید)، Light (relight با رنگ و جهت)، و Fluid (دود، آتش، آب روی پلیت خالی با IC-LoRA اختصاصی). FLUX 3 Image Klein فریم اول را در چند ثانیه ویرایش می‌کند و LTX 2.5 آن را تا آخر شات ادامه می‌دهد؛ پیکسل‌های دست‌نخورده دقیقاً همان پلیت می‌مانند و خروجی در فرمت و لایه‌های خود پلیت است (SDR→HDR آزمایشی، upscale تا 4K با SeedVR2).",
+   "v": "برای ما: مستقیم‌ترین ابزار clean plate و پاک کردن اشیا/ریگ و relight برای شات‌های استودیو و میکرو دراما، کاملاً لوکال. ARPC (RTX 4080 SUPER 16GB، 64GB RAM) دقیقاً روی حداقل تست‌شده است: کار می‌کند ولی کند، و پلیت بالای 2K توصیه نمی‌شود. چون پایداری سخت‌افزار ARPC هنوز حل نشده، اجرای سنگین بعد از چک پایداری؛ تا آن موقع تست روی Runpod. پیش‌نیاز: ۷۹GB روی درایو D."
+  },
+  {
+   "id": "planto3d",
+   "n": 168,
+   "t": "PlanTo3D (پلان PDF ← خانه‌ی مبله‌ی سه‌بعدی قابل راه رفتن؛ بدون AI)",
+   "cats": [
+    "blender",
+    "threejs",
+    "web-3d"
+   ],
+   "st": "ready",
+   "kind": "tool",
+   "repo": "23f2005639/planto3d",
+   "reel": "https://www.instagram.com/reel/Dgbl2k9BZhw/",
+   "img": "img/lib/planto3d.webp",
+   "lic": "MIT؛ متریال‌ها و مدل‌ها CC0 از Poly Haven (حدود ۷۵MB، جدا دانلود می‌شوند)",
+   "req": "Python 3، Node 18+، Blender 4.2+، poppler (روی ویندوز: winget install oschwartz10612.Poppler)؛ بدون GPU خاص (نور bake می‌شود)",
+   "added": "2026-12-02T16:35",
+   "chk": "2026-12-02",
+   "s": "پلان PDF خروجی CAD را می‌گیرد و بدون هیچ مدل AI یا LLM، فقط با هندسه و قانون و Blender، خانه‌ی مبله و قابل راه رفتن می‌سازد: دیوار (جفت خطوط موازی)، مقیاس (از ابعاد نوشته‌شده در اتاق)، در و پنجره، اتاق‌ها با flood fill و برچسب، پله و طبقه‌ها را تشخیص می‌دهد؛ صفحه‌ی Review برای اصلاح خطاها قبل از ساخت؛ مبلمان با قانون (تخت روی بلندترین دیوار آزاد، مبل رو به تلویزیون)؛ Blender مدل را می‌سازد و Cycles نور را در light map bake می‌کند. خروجی: house.glb + فایل .blend، و walkthrough مرورگری با Walk، نمای بالا، نقشه و Record.",
+   "v": "برای ما: نیمه‌ی اول همان ورک‌فلوی معماری ohneis652 (کارت ۱۱۲) را متن‌باز و قطعی انجام می‌دهد: پلان ← مدل Blender دقیق. بعد می‌شود حرکت دوربین eye level را روی آن گرفت و با Seedance یا trompe (کارت ۱۶۳) ظاهر فوتورئال داد، یا مستقیم در Unreal/Aximmetry به‌عنوان ست استفاده کرد. محدودیت: فقط PDF وکتوری خروجی CAD (نه اسکن)، و تشخیص بر اساس قراردادهای نقشه‌کشی خاص (برچسب‌هایی مثل BED، KIT). روی ARPC سبک و قابل تست است."
   }
  ],
  "changelog": [
+  {
+   "d": "2026-12-02 16:37",
+   "t": "PlanTo3D (پلان PDF ← خانه‌ی سه‌بعدی با Blender بدون AI؛ MIT) اضافه شد."
+  },
+  {
+   "d": "2026-12-02 16:36",
+   "t": "Paint a plate (AInVFX؛ clean/paint/relight روی پلیت با FLUX 3 Klein + LTX 2.5 در ComfyUI) اضافه شد."
+  },
+  {
+   "d": "2026-12-02 16:35",
+   "t": "Lightcraft Spark (previz مرورگری و کامپوزیت لایو پرده‌ی سبز با iPhone) اضافه شد."
+  },
   {
    "d": "2026-12-02 16:25",
    "t": "USB-LiDAR-VL53L9 (بُرد LiDAR یواس‌بی متن‌باز؛ اسکن mesh زنده روی Android با ARCore، Laan Labs) اضافه شد."
