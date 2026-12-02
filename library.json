@@ -3997,9 +3997,36 @@
    "chk": "2026-12-02",
    "s": "Agent Skill (نسخه‌ی 0.7.0، ۲۸ نوامبر ۲۰۲۶) برای ساخت بازی، صحنه‌ی تعاملی، صفحه‌ی وب، انیمیشن و ویدیو در سبک کتاب پاپ‌آپ کاغذی: کارت‌های چاپی با لبه‌ی برش نازک که روی لولا از زمین بلند می‌شوند، سایه‌ی نرم رنگی، لنز tilt-shift، حرکت لولا و صدای کاغذ. اعداد واقعی از یک بازی three.js منتشرشده را آموزش می‌دهد (انواع سازه، نور، لنز، کاراکتر)، حلقه‌ی measure-and-critique دارد و capture.py استیل و MP4 در سایزهای reel، square، 4k می‌گیرد. تولید تصویر فقط در صورت درخواست؛ همه‌چیز با کد.",
    "v": "برای ما: آماده‌ی تست در Claude Code روی ARPC (فقط یک npx skills add). کاربرد: bumper، تیتراژ و آیتم کودک برای GEM TV به سبک پاپ‌آپ، و ریلز ۹:۱۶ مستقیم از capture.py — بدون هزینه‌ی AI generation. تست پیشنهادی: «یک ریل ۸ ثانیه‌ای ۹:۱۶ از یک شهر کاغذی که طلوع می‌کند» و بررسی زمان رندر و کیفیت."
+  },
+  {
+   "id": "usb-lidar-vl53l9",
+   "n": 165,
+   "t": "USB-LiDAR-VL53L9 (ماژول LiDAR یواس‌بی ارزان برای Android/iPhone/PC)",
+   "cats": [
+    "depth",
+    "ar",
+    "spatial",
+    "image-3d"
+   ],
+   "st": "watch",
+   "kind": "hardware",
+   "repo": "RemiFM/USB-LiDAR-VL53L9",
+   "site": "https://www.youtube.com/watch?v=47Pw5VhnqPw",
+   "reel": "https://www.instagram.com/reel/DgaYLlssNpl/",
+   "img": "img/lib/usb-lidar-vl53l9.webp",
+   "lic": "MIT (PCB در KiCad 10، firmware، وب‌اپ)؛ اپ اسکن Laan Labs منتشر نشده (فقط لیست انتظار)",
+   "req": "ساخت PCB از فایل‌های Gerber/BOM یا انتظار برای نسخه‌ی آماده؛ سنسور ST VL53L9CX (حدود ۵۵ دلار طبق ریل)؛ وب‌اپ: Chrome/Edge + Node.js؛ برای اسکن موبایل: گوشی با ARCore/ARKit",
+   "added": "2026-12-02T16:25",
+   "chk": "2026-12-02",
+   "s": "بُرد USB-C متن‌باز (Remi De Coster، وضعیت Validated، ۱۲ نوامبر ۲۰۲۶) با سنسور dToF ماتریسی ST VL53L9CX: تا ۵۴×۴۲ ناحیه (حدود ۲٫۳ هزار نقطه)، برد ۵ سانتی‌متر تا ۸٫۸ متر، FOV ۵۵°×۴۲°، به‌علاوه‌ی IMU شش‌محوره و MCU STM32C552؛ به‌صورت USB CDC داده می‌فرستد و وب‌اپ three.js آن point cloud، depth map و IMU را زنده نشان می‌دهد و ضبط/پخش دارد. در ریل، Laan Labs (سازنده‌ی 3D Scanner App) آن را به Galaxy S23 FE وصل کرده: depth خام ۱۵ fps + ردیابی ARCore ← mesh زنده‌ی تکسچرشده، ۵۲۲ هزار vertex، همه روی گوشی بدون cloud و PC؛ نسخه‌ی iPhone/ARKit هم در ویدیو.",
+   "v": "برای ما: LiDAR ارزان برای گوشی‌های بدون LiDAR و برای پروژه‌ی AR (occlusion و mesh واقعی محیط فراتر از depth تخمینی ARCore). برای استودیو: سنسور depth کوچک برای تست occlusion یا tracking ساده، و ورودی depth واقعی برای R&D. محدودیت: رزولوشن depth پایین (۵۴×۴۲) است، پس جزئیات mesh از ترکیب با حرکت و تکسچر دوربین می‌آید. فعلاً فقط hardware خام؛ اپ اسکن Laan Labs عمومی نیست. ارزش ساخت دارد اگر پروژه‌ی AR به depth واقعی نیاز پیدا کند."
   }
  ],
  "changelog": [
+  {
+   "d": "2026-12-02 16:25",
+   "t": "USB-LiDAR-VL53L9 (بُرد LiDAR یواس‌بی متن‌باز؛ اسکن mesh زنده روی Android با ARCore، Laan Labs) اضافه شد."
+  },
   {
    "d": "2026-12-02 16:20",
    "t": "لی‌اوت ← AI: مثال معماری (پلان ← مدل Blender با Claude ← دوربین eye level ← Seedance 2.5، ohneis652) اضافه شد."
